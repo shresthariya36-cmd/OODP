@@ -1,0 +1,21 @@
+package Workshop_week1;
+import java.util.Scanner;
+
+public class q7 {
+	public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("Enter the principal amount: ");
+        double principal = input.nextDouble();
+        System.out.print("Enter the rate of interest (% per year): ");
+        double rate = input.nextDouble();
+        System.out.print("Enter the time period (years): ");
+        double time = input.nextDouble();
+
+        double interest = (principal * rate * time) / 100;
+
+        System.out.println("Simple Interest = " + interest);
+
+        input.close();
+    }
+}
